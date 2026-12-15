@@ -1,0 +1,100 @@
+{
+  "project_id": "example-channel",
+  "project_name": "Quiet Science Minute",
+  "language": "en",
+  "platforms": [
+    "youtube"
+  ],
+  "duration_sec": [
+    45,
+    60
+  ],
+  "duration_note": "one calm minute, one idea",
+  "images_per_video": 5,
+  "themes_file": "themes/example-channel.json",
+  "voice": {
+    "voice_id": "REPLACE_WITH_YOUR_ELEVENLABS_VOICE_ID",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.55,
+    "similarity_boost": 0.75,
+    "speed": 1.0,
+    "style": 0.0,
+    "cta_split": false,
+    "normalize_loudness": true,
+    "target_lufs": -16,
+    "output_format": "mp3_44100_128",
+    "post_filter": ""
+  },
+  "captions": {
+    "mode": "line",
+    "words_per_line": [
+      2,
+      3
+    ],
+    "animation": "fade_in",
+    "effect": "typewriter",
+    "delay_ms": 150,
+    "font": "Poppins",
+    "color": "#FFFFFF",
+    "outline": {
+      "color_ass": "&H00000000",
+      "width": 3
+    },
+    "shadow": {
+      "color_ass": "&H80000000",
+      "distance": 2
+    },
+    "fontsize_px": 64,
+    "position_px": {
+      "x": 540,
+      "y": 1100
+    }
+  },
+  "art_style": "Soft watercolor illustration with calm blue and warm amber tones, gentle grain, generous negative space, a small lone figure inside a vast scene.",
+  "art_style_avoid": "photorealism, neon colors, anime, 3D render, text, logos",
+  "image_quality": "low",
+  "loop": {
+    "enabled": false
+  },
+  "hook_style": {
+    "type": "in medias res",
+    "rule": "open inside a surprising observation about the theme; show the effect, never the cause",
+    "example": "The deepest fish in the ocean has no idea the sun exists."
+  },
+  "suspense_techniques": {
+    "silence_before_climax": {
+      "regra": "duck the music almost to zero for ~0.5s right before the climax line"
+    },
+    "verbal_rehook": {
+      "regra": "at each checkpoint, one short spoken line that re-opens the question"
+    },
+    "image_lag_behind_reveal": {
+      "regra": "the image for a reveal cuts slightly AFTER the keyword is spoken"
+    }
+  },
+  "music": {
+    "levels_db": {
+      "rest": -6,
+      "active": -6
+    }
+  },
+  "cta": {
+    "type": "none"
+  },
+  "youtube": {
+    "category_id": "27",
+    "contains_synthetic_media": true,
+    "made_for_kids": false,
+    "default_tags": [
+      "science",
+      "short",
+      "facts"
+    ],
+    "timezone": "UTC",
+    "daily_slots": [
+      "09:00",
+      "18:00"
+    ],
+    "max_uploads_per_day": 6
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "example-track-calm.mp3": {
+    "mood": [
+      "contemplative",
+      "hopeful"
+    ],
+    "universal": true
+  },
+  "example-track-dark.mp3": {
+    "mood": [
+      "tense",
+      "dramatic"
+    ]
+  }
+}

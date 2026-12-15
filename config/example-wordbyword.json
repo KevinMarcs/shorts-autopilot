@@ -1,0 +1,66 @@
+{
+  "project_id": "example-wordbyword",
+  "project_name": "Example Channel (word by word captions + fixed loop)",
+  "language": "en",
+  "platforms": [
+    "youtube"
+  ],
+  "duration_sec": [
+    30,
+    45
+  ],
+  "images_per_video": 5,
+  "themes_file": "themes/example-channel.json",
+  "voice": {
+    "voice_id": "REPLACE_WITH_YOUR_ELEVENLABS_VOICE_ID",
+    "model_id": "eleven_flash_v2_5"
+  },
+  "captions": {
+    "mode": "word_by_word",
+    "effect": "pop",
+    "font": "Anton",
+    "color": "#FFDE21",
+    "uppercase": true,
+    "outline": {
+      "color_ass": "&H00000000",
+      "width": 4
+    },
+    "shadow": {
+      "color_ass": "&H60000000",
+      "distance": 3
+    },
+    "fontsize_px": 90,
+    "position_px": {
+      "x": 540,
+      "y": 1250
+    }
+  },
+  "art_style": "Bold flat vector illustration, thick outlines, limited palette.",
+  "art_style_avoid": "photorealism, text",
+  "image_safety": {
+    "layer_1_prevention": "frame people from behind or in silhouette; never ask for a recognizable face",
+    "layer_2_retry": "if blocked, rewrite removing the trigger, keep the visual intent, max 3 tries",
+    "layer_3_fallback": "if retries are exhausted, use a generic image from assets/<project_id>/"
+  },
+  "loop": {
+    "enabled": true,
+    "opening_line": "Here is one thing nobody tells you...",
+    "closing_line": "...and that is the whole story."
+  },
+  "cta": {
+    "type": "none"
+  },
+  "youtube": {
+    "category_id": "27",
+    "contains_synthetic_media": true,
+    "made_for_kids": false,
+    "default_tags": [
+      "facts"
+    ],
+    "timezone": "UTC",
+    "daily_slots": [
+      "12:00"
+    ],
+    "max_uploads_per_day": 6
+  }
+}

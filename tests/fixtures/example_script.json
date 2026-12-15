@@ -1,0 +1,26 @@
+{
+  "project_id": "example-channel",
+  "theme_titulo": "Why the deep sea is silent",
+  "hook": "At the bottom of the ocean, a creature is shouting. And nothing answers.",
+  "development": "Down there the pressure is a thousand times what you feel. Sound should carry far in water... but the dark swallows almost everything. Light never made it this far. So the animals learned to make their own.",
+  "climax_line": "The loudest thing in the deep is not a sound at all.",
+  "reflection_or_consequence": "It is a glow, a tiny lantern hung in a place that never saw the sun... and it says one thing: I am here.",
+  "closing_reveal": "Silence is not the absence of life. Sometimes it is just life speaking in a different language.",
+  "full_narration": "At the bottom of the ocean, a creature is shouting. And nothing answers.\n\nDown there the pressure is a thousand times what you feel. Sound should carry far in water... but the dark swallows almost everything. Light never made it this far. So the animals learned to make their own.\n\nThe loudest thing in the deep is not a sound at all. It is a glow, a tiny lantern hung in a place that never saw the sun... and it says one thing: I am here.\n\nSilence is not the absence of life. Sometimes it is just life speaking in a different language.",
+  "checkpoints": [
+    {
+      "time_sec": 15,
+      "rehook_line": null
+    }
+  ],
+  "mood": "contemplative",
+  "image_scenes": {
+    "hook": "a tiny glowing fish far below a vast dark blue void",
+    "development": "a diver silhouette descending along a pale cliff of water",
+    "climax_line": "a single point of light in total darkness, enormous negative space",
+    "reflection_or_consequence": "a lantern-like glow drifting past a rocky ledge",
+    "closing_reveal": "a quiet horizon of deep blue with faint lights scattered like stars"
+  },
+  "estimated_duration_sec": 45,
+  "word_count": 90
+}
