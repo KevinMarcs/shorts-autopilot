@@ -1,0 +1,46 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg (Linux)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install ffmpeg (Windows)
+        if: runner.os == 'Windows'
+        run: choco install ffmpeg -y --no-progress
+      - name: Show tool versions
+        shell: bash
+        run: |
+          python --version
+          ffmpeg -version | head -1
+          ffmpeg -hide_banner -filters | grep -E " (ass|subtitles) " || echo "NO ass/subtitles filter"
+          ffmpeg -hide_banner -buildconf | grep -c libass || true
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Compile all modules
+        run: python -m compileall -q engine tests
+      - name: Import all modules
+        run: python tests/check_imports.py
+      - name: Unit tests
+        run: python tests/run_all.py
+      - name: Offline smoke test (stages 01 dry-run, 05-07, missing-key errors; no API keys)
+        run: python tests/smoke_offline.py
